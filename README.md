@@ -299,9 +299,9 @@ If you like this project, please ⭐ the repository.
 
 **Kunal Deshmukh**
 
-📧 Email: your-email@example.com
+📧 Email: 1015kunaldeshmukh@gmail.com
 
-🔗 GitHub: https://github.com/your-username
+🔗 GitHub: https://github.com/1015kunaldeshmukh
 
 ---
 
